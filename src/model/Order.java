@@ -9,7 +9,7 @@ public class Order {
     private int quantity;
     private OrderStatus status;
 
-    Order(int id, String customerName, String productName, double price, int quantity, OrderStatus status){
+    public Order(int id, String customerName, String productName, double price, int quantity, OrderStatus status){
         this.id = id;
         this.customerName = customerName;
         this.productName = productName;
